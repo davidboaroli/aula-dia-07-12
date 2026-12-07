@@ -1,0 +1,27 @@
+
+body {
+    display: flex;
+    flex-direction: column; /* Força tudo no body a ficar em coluna */
+    justify-content: center; 
+    align-items: center;    
+    min-height: 80vh;      
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1685a7;
+    text-align: center;
+}
+
+.cartao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+}
+
+.cartao img {
+    width: 100%;               
+    border: 2px solid #050505; 
+    border-radius: 10px;
+    margin: 15px 0;
+}
